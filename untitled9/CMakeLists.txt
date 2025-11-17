@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 4.0)
+project(untitled9)
+
+set(CMAKE_CXX_STANDARD 20)
+
+add_executable(untitled9 main.cpp
+        56.h
+        87.cpp)
